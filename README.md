@@ -32,6 +32,7 @@ Por ultimo y no menos importante resaltar que el archivo trabajado tiene como no
 | Dimensión | Segmento | Regla |
 
 | Edad | Joven | Edad menor de 30 años |
+
 | Edad | Adulto | Edad desde 30 y menor de 60 años |
 | Edad | Adulto Mayor | Edad igual o superior a 60 años |
 | Uso | Bajo uso | Menos de 5 llamadas y menos de 5 mensajes |
