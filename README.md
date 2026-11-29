@@ -36,8 +36,11 @@ Por ultimo y no menos importante resaltar que el archivo trabajado tiene como no
 | Edad | Adulto | Edad desde 30 y menor de 60 años |
 
 | Edad | Adulto Mayor | Edad igual o superior a 60 años | 
+
 | Uso | Bajo uso | Menos de 5 llamadas y menos de 5 mensajes |
+
 | Uso | Uso medio | Menos de 10 llamadas y menos de 10 mensajes, excluyendo bajo uso |
+
 | Uso | Alto uso | 10 o más llamadas o mensajes |
 
 ## 4. Principales resultados
@@ -47,7 +50,9 @@ Las estadísticas descriptivas compartidas incluyen 3.999 registros válidos par
 | Variable | Media | Mediana | Límite superior IQR | Máximo |
 
 | Mensajes | 5,52 | 5 | 11,50 | 17 |
+
 | Llamadas | 4,48 | 4 | 10,50 | 15 |
+
 | Minutos de llamadas | 23,32 | 19,78 | 61,86 | 155,69 |
 
 Se identificaron outliers superiores en las tres variables. Se recomienda conservar los registros que correspondan a consumos reales, previa revisión de su calidad, especialmente en la duración de llamadas.
