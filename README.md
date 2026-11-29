@@ -2,18 +2,19 @@
 
 ## 1. Objetivo del proyecto
 
-Analizar el comportamiento de los clientes de ConnectaTel mediante técnicas de análisis exploratorio de datos (EDA), limpieza y segmentación, con el fin de identificar patrones de consumo de llamadas y mensajes, detectar valores atípicos y generar recomendaciones comerciales para mejorar la oferta de planes.
+El siguiente tiene como propósito analizar el comportamiento de los clientes de ConnectaTel mediante técnicas de análisis exploratorio de datos (EDA) en concordancia con los conocimientos previamente adquiridos en el sprint 5 y 7, donde accionamos actividades de limpieza y segmentación, con el fin de identificar patrones de consumo de llamadas y mensajes, detectar valores atípicos y generar recomendaciones comerciales para mejorar la oferta de planes. El proyecto proporciona una metodología reproducible para transformar registros de telecomunicaciones en perfiles de clientes útiles para la toma de decisiones. La segmentación y el análisis de consumo permiten plantear estrategias de personalización, retención y migración de planes, sujetas a validación con indicadores comerciales y de rentabilidad.
 
 ## 2. Datasets utilizados
 
 | Dataset (DataFrame) | Descripción | Variables principales |
-| --- | --- | --- |
+
+En la primera parte utilizamos los Datasets `users` y `usage`:
 | `users` | Información demográfica y comercial de los usuarios. | `user_id`, `age`, `plan` |
 | `usage` | Registros históricos de uso de los servicios de telecomunicaciones. | `user_id`, `type`, duración de las llamadas |
 
-La clave común es `user_id`. Los registros de uso se agregan en `usage_agg` y se combinan con `users` para crear `user_profile`, la tabla de trabajo a nivel de cliente.
+Lo siguiente es usar como clave común entre los datasets  `users` y `usage` es `user_id` para crear `usage_agg`. Los registros de uso se agregan en `usage_agg` y se combinan con `users` para crear `user_profile`, la tabla de trabajo a nivel de cliente.
 
-> Los nombres físicos y formatos de los archivos fuente deben verificarse en el notebook original; los nombres anteriores corresponden a los DataFrames utilizados durante el análisis.
+Por ultimo y no menos importante resaltar que el archivo trabajado tiene como nombre S7 Version-Estudiante-Project-ConnectaTel.ipynb
 
 ## 3. Etapas del análisis
 
@@ -29,7 +30,7 @@ La clave común es `user_id`. Los registros de uso se agregan en `usage_agg` y s
 ### Criterios de segmentación
 
 | Dimensión | Segmento | Regla |
-| --- | --- | --- |
+
 | Edad | Joven | Edad menor de 30 años |
 | Edad | Adulto | Edad desde 30 y menor de 60 años |
 | Edad | Adulto Mayor | Edad igual o superior a 60 años |
@@ -42,7 +43,7 @@ La clave común es `user_id`. Los registros de uso se agregan en `usage_agg` y s
 Las estadísticas descriptivas compartidas incluyen 3.999 registros válidos para cada métrica de consumo.
 
 | Variable | Media | Mediana | Límite superior IQR | Máximo |
-| --- | ---: | ---: | ---: | ---: |
+
 | Mensajes | 5,52 | 5 | 11,50 | 17 |
 | Llamadas | 4,48 | 4 | 10,50 | 15 |
 | Minutos de llamadas | 23,32 | 19,78 | 61,86 | 155,69 |
@@ -99,7 +100,3 @@ jupyter notebook
 - Ejecutar las funciones de segmentación y verificar que no se clasifiquen valores faltantes como alto uso o adulto mayor por error.
 - Reproducir los gráficos de segmentación y calcular las frecuencias y porcentajes mediante `value_counts()`; cruzar edad, consumo y plan para sustentar los insights.
 - Comparar los resultados con las estadísticas de referencia de la sección 4. Las diferencias pueden depender de la versión de los datos y de las decisiones de limpieza.
-
-## 8. Conclusión
-
-El proyecto proporciona una metodología reproducible para transformar registros de telecomunicaciones en perfiles de clientes útiles para la toma de decisiones. La segmentación y el análisis de consumo permiten plantear estrategias de personalización, retención y migración de planes, sujetas a validación con indicadores comerciales y de rentabilidad.
